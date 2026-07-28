@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" id="html">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>FocusDesk - Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- ===== NAVBAR (CENTERED - Connected to Landing) ===== -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="logo">
+            <svg class="logo-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span>Focus<span>Desk</span></span>
+        </a>
+        
+        <!-- Nav Links - CENTER -->
+        <div class="nav-links-center">
+            <a href="index.html#features">Features</a>
+            <a href="index.html#benefits">Benefits</a>
+            <a href="index.html#faq">FAQ</a>
+            <a href="index.html#about">About</a>
+            <a href="index.html#contact">Contact</a>
+        </div>
+        
+        <div class="nav-auth">
+            
+            <a href="dashboard.html" class="btn-primary nav-cta"> Dashboard</a>
+        </div>
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#benefits">Benefits</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#contact">Contact</a>
+        <a href="dashboard.html" class="btn-primary"> Dashboard</a>
+    </div>
+</nav>
+
+<!-- ===== SIDEBAR ===== -->
+<aside class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+        <a href="index.html" class="logo">
+            <svg class="logo-icon" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+            <span>Focus<span>Desk</span></span>
+        </a>
+        <button class="sidebar-close" onclick="closeSidebar()">✕</button>
+    </div>
+    <nav class="sidebar-nav">
+        <a href="#" class="sidebar-link active" data-page="overview" onclick="showPage('overview', this)">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zm10 0a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z"/></svg> Overview
+        </a>
+        <a href="#" class="sidebar-link" data-page="planner" onclick="showPage('planner', this)">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"/></svg> Study Planner
+        </a>
+        <a href="#" class="sidebar-link" data-page="assignments" onclick="showPage('assignments', this)">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/></svg> Assignments
+        </a>
+        <a href="#" class="sidebar-link" data-page="notes" onclick="showPage('notes', this)">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg> Notes
+        </a>
+        <a href="#" class="sidebar-link" data-page="pomodoro" onclick="showPage('pomodoro', this)">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Pomodoro
+        </a>
+        <a href="#" class="sidebar-link" data-page="habits" onclick="showPage('habits', this)">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg> Habits
+        </a>
+        <a href="#" class="sidebar-link" data-page="settings" onclick="showPage('settings', this)">
+            <svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg> Settings
+        </a>
+    </nav>
+</aside>
+
+<!-- ===== MAIN CONTENT ===== -->
+<div class="main-content">
+    <header class="top-navbar">
+        <div class="navbar-left">
+            <button class="hamburger-btn" onclick="toggleSidebar()"><span></span><span></span><span></span></button>
+            <h1 id="pageTitle">Overview</h1>
+        </div>
+        <div class="navbar-right">
+            <button onclick="toggleDarkMode()" class="theme-toggle">
+                <svg class="theme-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+            </button>
+            <div class="avatar">S</div>
+        </div>
+    </header>
+    
+    <div class="content-area">
+        
+        <!-- ===== OVERVIEW ===== -->
+        <div id="page-overview" class="page-section active">
+            <h2 class="page-title"> Overview</h2>
+            <div class="stats-grid">
+                <div class="stat-card"><p class="stat-label">Total Tasks</p><p class="stat-number" id="totalTasks">0</p></div>
+                <div class="stat-card"><p class="stat-label">Completed</p><p class="stat-number text-emerald-600" id="completedTasks">0</p></div>
+                <div class="stat-card"><p class="stat-label">Habit Streak</p><p class="stat-number text-amber-600" id="totalStreak">🔥 0</p></div>
+                <div class="stat-card"><p class="stat-label">Assignments</p><p class="stat-number text-purple-600" id="totalAssignments">0</p></div>
+            </div>
+            <div class="overview-grid">
+                <div class="stat-card"><h3 class="card-title">📋 Recent Tasks</h3><div id="recentTasks" class="recent-tasks"><p class="empty-state">No tasks yet</p></div></div>
+                <div class="stat-card"><h3 class="card-title">📊 Quick Stats</h3><div class="quick-stats"><div class="quick-stat"><span>Tasks Done</span><span id="statDone">0</span></div><div class="quick-stat"><span>Habits Tracked</span><span id="statHabits">0</span></div><div class="quick-stat"><span>Notes Created</span><span id="statNotes">0</span></div></div></div>
+            </div>
+        </div>
+        
+        <!-- ===== PLANNER ===== -->
+        <div id="page-planner" class="page-section">
+            <h2 class="page-title">📋 Study Planner</h2>
+            <div class="stat-card">
+                <div class="form-row">
+                    <input type="text" id="taskInput" placeholder="Enter task..." class="form-input" />
+                    <input type="date" id="taskDate" class="form-input" />
+                    <button onclick="addTask()" class="btn-primary">➕ Add Task</button>
+                </div>
+            </div>
+            <div id="taskList" class="task-list"><p class="empty-state">No tasks yet. Add one above!</p></div>
+        </div>
+        
+        <!-- ===== ASSIGNMENTS ===== -->
+        <div id="page-assignments" class="page-section">
+            <h2 class="page-title">📝 Assignments</h2>
+            <div class="stat-card">
+                <div class="form-row">
+                    <input type="text" id="assignmentInput" placeholder="Assignment name..." class="form-input" />
+                    <input type="text" id="assignmentSubject" placeholder="Subject..." class="form-input" />
+                    <input type="date" id="assignmentDate" class="form-input" />
+                    <button onclick="addAssignment()" class="btn-primary">➕ Add</button>
+                </div>
+            </div>
+            <div id="assignmentList" class="task-list"><p class="empty-state">No assignments yet</p></div>
+        </div>
+        
+        <!-- ===== NOTES ===== -->
+        <div id="page-notes" class="page-section">
+            <h2 class="page-title">📓 Notes</h2>
+            <div class="stat-card">
+                <div class="form-row">
+                    <input type="text" id="noteTitle" placeholder="Note title..." class="form-input" />
+                    <button onclick="addNote()" class="btn-primary">➕ New Note</button>
+                </div>
+            </div>
+            <div id="noteList" class="notes-grid"><p class="empty-state" style="grid-column:1/-1;">No notes yet. Create your first note!</p></div>
+        </div>
+        
+        <!-- ===== POMODORO ===== -->
+        <div id="page-pomodoro" class="page-section">
+            <h2 class="page-title">⏰ Pomodoro Timer</h2>
+            <div class="stat-card timer-container">
+                <div class="timer-circle" id="timerCircle">
+                    <span id="timerDisplay">25:00</span>
+                    <span class="timer-mode" id="timerMode">Focus</span>
+                </div>
+                <div class="timer-controls">
+                    <button onclick="startTimer()" class="btn-primary">▶ Start</button>
+                    <button onclick="pauseTimer()" class="btn-secondary">⏸ Pause</button>
+                    <button onclick="resetTimer()" class="btn-danger">⏹ Reset</button>
+                </div>
+                <div class="timer-sessions">Sessions: <span id="sessionCount">0</span></div>
+            </div>
+        </div>
+        
+        <!-- ===== HABITS ===== -->
+        <div id="page-habits" class="page-section">
+            <h2 class="page-title">🔥 Habit Tracker</h2>
+            <div class="stat-card">
+                <div class="form-row">
+                    <input type="text" id="habitInput" placeholder="New habit..." class="form-input" />
+                    <button onclick="addHabit()" class="btn-primary">➕ Add Habit</button>
+                </div>
+            </div>
+            <div id="habitList" class="task-list"><p class="empty-state">No habits yet. Start building one!</p></div>
+        </div>
+        
+        <!-- ===== SETTINGS ===== -->
+        <div id="page-settings" class="page-section">
+            <h2 class="page-title">⚙️ Settings</h2>
+            <div class="stat-card settings-card">
+                <div class="settings-item"><span>🌙 Dark Mode</span><button onclick="toggleDarkMode()" class="btn-primary btn-sm">Toggle</button></div>
+                <hr class="settings-divider" />
+                <div class="settings-item"><span>🗑️ Reset All Data</span><button onclick="resetAllData()" class="btn-danger btn-sm">Reset</button></div>
+                <hr class="settings-divider" />
+                <div class="settings-item"><span>📥 Export Data (JSON)</span><button onclick="exportData()" class="btn-primary btn-sm">Export</button></div>
+                <hr class="settings-divider" />
+                <div class="settings-info"><p>💾 Data stored in LocalStorage. No account needed.</p><p class="settings-version">FocusDesk v1.0 | Built for #CodeWithAffaq</p></div>
+            </div>
+        </div>
+        
+    </div>
+</div>
+
+<div class="sidebar-overlay" id="sidebarOverlay" onclick="closeSidebar()"></div>
+
+<script src="js/storage.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

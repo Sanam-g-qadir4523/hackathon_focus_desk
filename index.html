@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FocusDesk - Plan Better, Study Smarter</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+    <!-- ===== NAVBAR (CENTERED) ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <!-- Logo - Left -->
+            <a href="index.html" class="logo">
+                <svg class="logo-icon" fill="currentColor" viewBox="0 0 24 24">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                </svg>
+                <span>Focus<span>Desk</span></span>
+            </a>
+
+            <!-- Nav Links - CENTER -->
+            <div class="nav-links-center">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#benefits">Benefits</a>
+                <a href="#faq">FAQ</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <!-- Auth Buttons - Right -->
+            <div class="nav-auth">
+                <!-- ✅ DASHBOARD BUTTON -->
+                <a href="dashboard.html" class="btn-primary nav-cta"> Dashboard</a>
+                <!-- Mobile Menu Button -->
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu -->
+            <div class="mobile-menu" id="mobileMenu">
+                <a href="#features">Features</a>
+                <a href="#benefits">Benefits</a>
+                <a href="#faq">FAQ</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#" class="btn-login">Login</a>
+                <a href="dashboard.html" class="btn-primary"> Dashboard</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO ===== -->
+    <section class="hero" id="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">🎓 Better Education For A Better Future</span>
+                <h1 class="hero-title">Welcome to <br /><span class="highlight">FocusDesk</span></h1>
+                <p class="hero-subtitle">Plan Better, <span>Study Smarter.</span></p>
+                <p class="hero-description">All-in-one platform to help students plan, organize, and track their study journey. From school to university — we've got you covered.</p>
+                <div class="hero-buttons">
+                    <!-- ✅ DASHBOARD BUTTON -->
+                    <a href="dashboard.html" class="btn-primary"> Dashboard</a>
+                    <a href="#features" class="btn-outline">📖 Learn More</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <p class="stat-number counter" data-target="10000">0<span class="plus">+</span></p>
+                        <p class="stat-label">Students Active</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="stat-number counter" data-target="95">0<span class="plus">%</span></p>
+                        <p class="stat-label">Satisfaction Rate</p>
+                    </div>
+                    <div class="stat-item">
+                        <p class="stat-number">4.9<span class="plus"></span></p>
+                        <p class="stat-label">User Rating</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <img src="\image\image.jpeg" 
+                     alt="Students Studying" 
+                     class="hero-img" />
+                
+            
+        </div>
+    </section>
+
+    <!-- ===== FEATURES ===== -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Features</span>
+                <h2 class="section-title">Everything You Need to <span class="gradient-text">Study Smarter</span></h2>
+                <p class="section-description">FocusDesk combines all the tools students need in one beautiful dashboard.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-card">
+                    <div class="feature-icon" style="background:#EEF2FF; color:#4F46E5;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+                        </svg>
+                    </div>
+                    <h3>Study Planner</h3>
+                    <p>Organize your tasks, set deadlines, and never miss an assignment again.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon" style="background:#F5F3FF; color:#7C3AED;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3>Pomodoro Timer</h3>
+                    <p>Stay focused with 25/5 minute study sessions and track your productive hours.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon" style="background:#ECFDF5; color:#10B981;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                        </svg>
+                    </div>
+                    <h3>Habit Tracker</h3>
+                    <p>Build daily habits, maintain streaks, and track your personal growth.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon" style="background:#FFFBEB; color:#F59E0B;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2M9 7a2 2 0 012-2h2a2 2 0 012 2m0 10V7m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2" />
+                        </svg>
+                    </div>
+                    <h3>Assignment Tracker</h3>
+                    <p>Keep track of all your assignments, subjects, and pending submissions.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon" style="background:#FFF1F2; color:#EF4444;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z" />
+                        </svg>
+                    </div>
+                    <h3>Notes</h3>
+                    <p>Quick notes, study materials, and important reminders all in one place.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon" style="background:#ECFEFF; color:#06B6D4;">
+                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+                        </svg>
+                    </div>
+                    <h3>Progress Analytics</h3>
+                    <p>Visual charts and insights to track your learning progress over time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== BENEFITS ===== -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Why FocusDesk?</span>
+                <h2 class="section-title">Built for <span class="gradient-text">Every Student</span></h2>
+                <p class="section-description">No matter your education level — we have the perfect tools for you.</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card premium-card">
+                    <div class="benefit-icon-wrapper"><span class="benefit-icon">🏫</span></div>
+                    <h4>School Students</h4>
+                    <p>Manage homework, projects, and study schedules with ease.</p>
+                    <span class="benefit-tag">Grades 1-12</span>
+                </div>
+                <div class="benefit-card premium-card">
+                    <div class="benefit-icon-wrapper"><span class="benefit-icon">🎓</span></div>
+                    <h4>College Students</h4>
+                    <p>Track assignments, exams, semester goals, and balance multiple subjects.</p>
+                    <span class="benefit-tag">Undergraduate</span>
+                </div>
+                <div class="benefit-card premium-card">
+                    <div class="benefit-icon-wrapper"><span class="benefit-icon">🏛️</span></div>
+                    <h4>University Students</h4>
+                    <p>Research projects, thesis tracking, conference papers, and advanced study.</p>
+                    <span class="benefit-tag">Postgraduate</span>
+                </div>
+                <div class="benefit-card premium-card">
+                    <div class="benefit-icon-wrapper"><span class="benefit-icon">📚</span></div>
+                    <h4>Self-Learners</h4>
+                    <p>Track online courses, skill development, daily progress, and lifelong learning.</p>
+                    <span class="benefit-tag">Lifelong Learning</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">About FocusDesk</span>
+                    <h2 class="section-title">Empowering Students <span class="gradient-text">Worldwide</span></h2>
+                    <p class="about-description">FocusDesk was born from a simple idea: <strong>students deserve better tools</strong>. We believe that every student, regardless of their background or education level, should have access to a platform that helps them plan, organize, and succeed.</p>
+                    <div class="about-stats">
+                        <div><span class="about-number">10K+</span><span class="about-label">Active Users</span></div>
+                        <div><span class="about-number">50+</span><span class="about-label">Countries</span></div>
+                        <div><span class="about-number">4.9</span><span class="about-label">User Rating</span></div>
+                    </div>
+                    <div class="about-mission">
+                        <p> <strong>Our Mission:</strong> Make studying smarter, not harder.</p>
+                        <p> <strong>Our Vision:</strong> A world where every student reaches their full potential.</p>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="about-image-wrapper glass-card">
+                        <div class="about-image-content">
+                            <span class="about-emoji"></span>
+                            <h3>Built with  for Students</h3>
+                            <p>Created by students, for students. We understand your challenges because we've been there.</p>
+                            <div class="about-badges"><span>✅ Free Forever</span><span>🔒 Privacy First</span><span>🌍 Global Community</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-grid">
+                <div class="faq-item glass-card">
+                    <button class="faq-question"><span>Is FocusDesk completely free?</span><svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>Yes! FocusDesk is completely free for all students. No hidden charges or premium plans.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question"><span>Do I need to create an account?</span><svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>No account needed! Your data is saved locally in your browser using LocalStorage.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question"><span>Which devices are supported?</span><svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>FocusDesk works on all devices - desktop, tablet, and mobile. Fully responsive!</p>
+                    </div>
+                </div>
+                <div class="faq-item glass-card">
+                    <button class="faq-question"><span>How is my data stored?</span><svg class="faq-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                        </svg></button>
+                    <div class="faq-answer">
+                        <p>All your data is stored locally in your browser's LocalStorage. Nothing is sent to any server.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Get in Touch</span>
+                <h2 class="section-title">We'd Love to <span class="gradient-text">Hear From You</span></h2>
+                <p class="section-description">Have questions, suggestions, or feedback? Reach out to us!</p>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-form-wrapper glass-card">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group"><label for="contactName">Your Name</label><input type="text" id="contactName" placeholder="Enter your name" class="form-input" required /></div>
+                        <div class="form-group"><label for="contactEmail">Your Email</label><input type="email" id="contactEmail" placeholder="Enter your email" class="form-input" required /></div>
+                        <div class="form-group"><label for="contactMessage">Your Message</label><textarea id="contactMessage" rows="4" placeholder="Write your message here..." class="form-input" required></textarea></div>
+                        <button type="submit" class="btn-primary btn-large" style="width:100%;">📨 Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="contact-card glass-card">
+                        <h4>📍 Visit Us</h4>
+                        <p>123 Education Street,<br />Learning City, LC 12345</p>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <h4>📧 Email Us</h4>
+                        <p>support@focusdesk.com<br />hello@focusdesk.com</p>
+                    </div>
+                    <div class="contact-card glass-card">
+                        <h4>📞 Call Us</h4>
+                        <p>+1 (555) 123-4567<br />Mon-Fri 9AM-6PM</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo"><svg fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+                        </svg><span>Focus<span>Desk</span></span></div>
+                    <p class="footer-tagline">Plan Better, Study Smarter.</p>
+                    <p class="footer-desc">Empowering students worldwide with tools to achieve their academic goals.</p>
+                </div>
+                <div class="footer-col">
+                    <h5>About</h5>
+                    <ul>
+                        <li><a href="#about">Our Mission</a></li>
+                        <li><a href="#about">Our Vision</a></li>
+                        <li><a href="#about">Our Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Blog</h5>
+                    <ul>
+                        <li><a href="https://www.educationcorner.com/study-skills/"> Study Tips & Tricks</a></li>
+                        <li><a href="https://clickup.com/blog/productivity-hacks/"> Productivity Hacks</a></li>
+                        <li><a href="https://cognitivetrain.com/memory-techniques/"> Memory Techniques</a></li>
+                        <li><a href="https://www.educba.com/exam-preparation/"> Exam Preparation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Follow Us</h5>
+                    <div class="footer-resources">
+                        <h6>📖 Recommended Resources</h6>
+                        <ul>
+                            <li><a href="#">📘 Online Courses</a></li>
+                            <li><a href="#">📗 Free Textbooks</a></li>
+                            <li><a href="https://study.com/resources/college-scholarships-guide">📙 Scholarship Guide</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-divider"></div>
+                <p class="footer-copyright">© 2026 FocusDesk — All Rights Reserved. <span class="highlight-name">created by Sana G.Qadir</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+
+</html>
